@@ -16582,6 +16582,7 @@ private-networks:UpdateNetworkSitePlan
 profile:AddProfileKey
 profile:AssociateStreamForSegments
 profile:BatchGetCalculatedAttributeForProfile
+profile:BatchGetIntentForProfile
 profile:BatchGetProfile
 profile:CreateCalculatedAttributeDefinition
 profile:CreateDomain
@@ -16605,6 +16606,7 @@ profile:DeleteDomainObjectType
 profile:DeleteEventStream
 profile:DeleteEventTrigger
 profile:DeleteIntegration
+profile:DeleteIntentDefinition
 profile:DeleteProfile
 profile:DeleteProfileKey
 profile:DeleteProfileObject
@@ -16627,6 +16629,7 @@ profile:GetEventStream
 profile:GetEventTrigger
 profile:GetIdentityResolutionJob
 profile:GetIntegration
+profile:GetIntentDefinition
 profile:GetMatches
 profile:GetObjectTypeAttributeStatistics
 profile:GetProfileHistoryRecord
@@ -16660,6 +16663,7 @@ profile:ListEventStreams
 profile:ListEventTriggers
 profile:ListIdentityResolutionJobs
 profile:ListIntegrations
+profile:ListIntentTypes
 profile:ListObjectTypeAttributeValues
 profile:ListObjectTypeAttributes
 profile:ListProfileAttributeValues
@@ -16680,6 +16684,7 @@ profile:ListWorkflows
 profile:MergeProfiles
 profile:PutDomainObjectType
 profile:PutIntegration
+profile:PutIntentDefinition
 profile:PutProfileObject
 profile:PutProfileObjectType
 profile:PutSegmentSubscription
