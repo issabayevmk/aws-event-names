@@ -2482,10 +2482,13 @@ bcm-recommended-actions:ListRecommendedActions
 bedrock-agentcore:AddDatasetExamples
 bedrock-agentcore:AllowVendedLogDeliveryForResource
 bedrock-agentcore:AuthorizeAction
+bedrock-agentcore:AuthorizePaymentIntent
 bedrock-agentcore:BatchCreateMemoryRecords
 bedrock-agentcore:BatchDeleteMemoryRecords
 bedrock-agentcore:BatchPutGatewayRateLimits
 bedrock-agentcore:BatchUpdateMemoryRecords
+bedrock-agentcore:CancelPaymentIntent
+bedrock-agentcore:CapturePaymentIntent
 bedrock-agentcore:CompleteResourceTokenAuth
 bedrock-agentcore:ConnectBrowserAutomationStream
 bedrock-agentcore:ConnectBrowserLiveViewStream
@@ -2495,6 +2498,7 @@ bedrock-agentcore:CreateAgentRuntimeEndpoint
 bedrock-agentcore:CreateApiKeyCredentialProvider
 bedrock-agentcore:CreateBrowser
 bedrock-agentcore:CreateBrowserProfile
+bedrock-agentcore:CreateBuyerApprovalUrl
 bedrock-agentcore:CreateCapacityProvider
 bedrock-agentcore:CreateCodeInterpreter
 bedrock-agentcore:CreateConfigurationBundle
@@ -2515,6 +2519,7 @@ bedrock-agentcore:CreateOnlineEvaluationConfig
 bedrock-agentcore:CreatePaymentConnector
 bedrock-agentcore:CreatePaymentCredentialProvider
 bedrock-agentcore:CreatePaymentInstrument
+bedrock-agentcore:CreatePaymentIntent
 bedrock-agentcore:CreatePaymentManager
 bedrock-agentcore:CreatePaymentSession
 bedrock-agentcore:CreatePolicy
@@ -2601,6 +2606,7 @@ bedrock-agentcore:GetPaymentConnector
 bedrock-agentcore:GetPaymentCredentialProvider
 bedrock-agentcore:GetPaymentInstrument
 bedrock-agentcore:GetPaymentInstrumentBalance
+bedrock-agentcore:GetPaymentIntent
 bedrock-agentcore:GetPaymentManager
 bedrock-agentcore:GetPaymentSession
 bedrock-agentcore:GetPolicy
@@ -2622,6 +2628,7 @@ bedrock-agentcore:GetWorkloadAccessTokenForJWT
 bedrock-agentcore:GetWorkloadAccessTokenForUserId
 bedrock-agentcore:GetWorkloadIdentity
 bedrock-agentcore:IngestData
+bedrock-agentcore:InitiatePaymentIntent
 bedrock-agentcore:InvokeAgentRuntime
 bedrock-agentcore:InvokeAgentRuntimeCommand
 bedrock-agentcore:InvokeAgentRuntimeCommandShell
@@ -2698,6 +2705,7 @@ bedrock-agentcore:PutResourcePolicy
 bedrock-agentcore:PutSystemLogEvents
 bedrock-agentcore:ResetTokenVaultKeyMaterial
 bedrock-agentcore:RetrieveMemoryRecords
+bedrock-agentcore:RotatePaymentConnectorCredentials
 bedrock-agentcore:SaveBrowserSessionProfile
 bedrock-agentcore:SearchRegistryRecords
 bedrock-agentcore:SetTokenVaultCMK
@@ -8883,6 +8891,7 @@ elasticmapreduce:GetPersistentAppUIPresignedURL
 elasticmapreduce:GetSession
 elasticmapreduce:GetSessionEndpoint
 elasticmapreduce:GetStudioSessionMapping
+elasticmapreduce:GetSystemTablesConfiguration
 elasticmapreduce:LinkRepository
 elasticmapreduce:ListBootstrapActions
 elasticmapreduce:ListClusters
@@ -8908,6 +8917,7 @@ elasticmapreduce:PutAutoScalingPolicy
 elasticmapreduce:PutAutoTerminationPolicy
 elasticmapreduce:PutBlockPublicAccessConfiguration
 elasticmapreduce:PutManagedScalingPolicy
+elasticmapreduce:PutSystemTablesConfiguration
 elasticmapreduce:PutWorkspaceAccess
 elasticmapreduce:RemoveAutoScalingPolicy
 elasticmapreduce:RemoveAutoTerminationPolicy
