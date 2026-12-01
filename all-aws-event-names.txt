@@ -7182,6 +7182,7 @@ drs:NotifyConsistencyAttainedForDrs
 drs:NotifyReplicationServerAuthenticationForDrs
 drs:NotifyVolumeEventForDrs
 drs:PutLaunchAction
+drs:RebindSourceServer
 drs:ReorderRecoveryPlanSteps
 drs:RetryDataReplication
 drs:RetryRecoveryPlanExecutionStep
@@ -12869,6 +12870,7 @@ kms:UpdatePrimaryRegion
 kms:Verify
 kms:VerifyMac
 lakeformation:AddLFTagsToResource
+lakeformation:AnalyzeAccess
 lakeformation:AttachRLSPolicy
 lakeformation:BatchGrantPermissions
 lakeformation:BatchRevokePermissions
@@ -12905,6 +12907,7 @@ lakeformation:GetQueryStatistics
 lakeformation:GetRLSPolicy
 lakeformation:GetResourceLFTags
 lakeformation:GetTableObjects
+lakeformation:GetTemporaryGlueFunctionCredentials
 lakeformation:GetTemporaryGluePartitionCredentials
 lakeformation:GetTemporaryGlueTableCredentials
 lakeformation:GetWorkUnitResults
@@ -16332,8 +16335,12 @@ payments:BatchGetFinancialRecord
 payments:CreateConnectedAccount
 payments:CreateFinancingApplication
 payments:CreatePaymentInstrument
+payments:CreatePaymentsManagerIntegration
+payments:CreatePaymentsManagerIntegrationUser
 payments:DeleteConnectedAccount
 payments:DeletePaymentInstrument
+payments:DeletePaymentsManagerIntegration
+payments:DeletePaymentsManagerIntegrationUser
 payments:GetAccountBalance
 payments:GetConnectedAccount
 payments:GetFinancialRecord
@@ -16343,6 +16350,7 @@ payments:GetFinancingLineWithdrawal
 payments:GetFinancingOption
 payments:GetPaymentInstrument
 payments:GetPaymentStatus
+payments:GetPaymentsManagerIntegration
 payments:ListConnectedAccounts
 payments:ListFinancialRecords
 payments:ListFinancingApplications
@@ -16352,6 +16360,8 @@ payments:ListPaymentInstruments
 payments:ListPaymentPreferences
 payments:ListPaymentProgramOptions
 payments:ListPaymentProgramStatus
+payments:ListPaymentsManagerIntegrationUsers
+payments:ListPaymentsManagerIntegrations
 payments:ListTagsForResource
 payments:MakePayment
 payments:TagResource
@@ -16359,6 +16369,7 @@ payments:UntagResource
 payments:UpdateFinancingApplication
 payments:UpdatePaymentInstrument
 payments:UpdatePaymentPreferences
+payments:UpdatePaymentsManagerIntegration
 pca-connector-ad:CreateConnector
 pca-connector-ad:CreateDirectoryRegistration
 pca-connector-ad:CreateServicePrincipalName
