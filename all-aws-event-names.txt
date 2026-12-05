@@ -23144,6 +23144,7 @@ wellarchitected:GetReviewTemplateAnswer
 wellarchitected:GetReviewTemplateLensReview
 wellarchitected:GetWorkload
 wellarchitected:ImportLens
+wellarchitected:ListAgentContextSuggestions
 wellarchitected:ListAgentContexts
 wellarchitected:ListAgentGoals
 wellarchitected:ListAgentOrganizationalReports
