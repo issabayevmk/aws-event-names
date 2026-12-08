@@ -4026,6 +4026,23 @@ clouddirectory:UpdateSchema
 clouddirectory:UpdateTypedLinkFacet
 clouddirectory:UpgradeAppliedSchema
 clouddirectory:UpgradePublishedSchema
+cloudextensions:CreateProfile
+cloudextensions:CreateProfileEntry
+cloudextensions:DeleteProfile
+cloudextensions:DeleteProfileEntry
+cloudextensions:GetExtension
+cloudextensions:GetProfile
+cloudextensions:GetProfileEntry
+cloudextensions:ListExtensionVersions
+cloudextensions:ListExtensions
+cloudextensions:ListProfileEntries
+cloudextensions:ListProfiles
+cloudextensions:ListTagsForResource
+cloudextensions:SyncState
+cloudextensions:TagResource
+cloudextensions:UntagResource
+cloudextensions:UpdateProfile
+cloudextensions:UpdateProfileEntry
 cloudformation:ActivateOrganizationsAccess
 cloudformation:ActivateType
 cloudformation:BatchDescribeTypeConfigurations
@@ -11354,6 +11371,7 @@ iam:UpdateAccountName
 iam:UpdateAccountPasswordPolicy
 iam:UpdateAssumeRolePolicy
 iam:UpdateCloudFrontPublicKey
+iam:UpdateDelegationRequest
 iam:UpdateGroup
 iam:UpdateLoginProfile
 iam:UpdateOpenIDConnectProvider
@@ -13753,6 +13771,8 @@ lightsail:UpdateRelationalDatabase
 lightsail:UpdateRelationalDatabaseParameters
 logs:AssociateKmsKey
 logs:AssociateSourceToS3TableIntegration
+logs:BatchDeleteAccountUsageLimit
+logs:BatchPutAccountUsageLimit
 logs:CallWithBearerToken
 logs:CancelExportTask
 logs:CancelImportTask
@@ -13831,6 +13851,7 @@ logs:GetTransformer
 logs:IntegrateWithDataset
 logs:IntegrateWithS3Table
 logs:Link
+logs:ListAccountUsageLimits
 logs:ListAggregateLogGroupSummaries
 logs:ListAnomalies
 logs:ListEntitiesForLogGroup
@@ -14331,6 +14352,7 @@ mediaconvert:DescribeEndpoints
 mediaconvert:DisassociateCertificate
 mediaconvert:GetJob
 mediaconvert:GetJobTemplate
+mediaconvert:GetJobsQueryResults
 mediaconvert:GetPolicy
 mediaconvert:GetPreset
 mediaconvert:GetQueue
@@ -14343,6 +14365,7 @@ mediaconvert:ListVersions
 mediaconvert:Probe
 mediaconvert:PutPolicy
 mediaconvert:SearchJobs
+mediaconvert:StartJobsQuery
 mediaconvert:TagResource
 mediaconvert:UntagResource
 mediaconvert:UpdateJobTemplate
@@ -16136,6 +16159,7 @@ organizations:MoveAccount
 organizations:PutResourcePolicy
 organizations:RegisterDelegatedAdministrator
 organizations:RemoveAccountFromOrganization
+organizations:ResendOneTimePasscode
 organizations:TagResource
 organizations:TerminateResponsibilityTransfer
 organizations:UntagResource
