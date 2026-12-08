@@ -5644,6 +5644,7 @@ AssociateCustomerProfilesDomain:connect
 AssociateDefaultVocabulary:connect
 AssociateEmailAddressAlias:connect
 AssociateFlow:connect
+AssociateHoursOfOperations:connect
 AssociateInstanceStorageConfig:connect
 AssociateLambdaFunction:connect
 AssociateLexBot:connect
@@ -5789,6 +5790,7 @@ DisassociateBot:connect
 DisassociateCustomerProfilesDomain:connect
 DisassociateEmailAddressAlias:connect
 DisassociateFlow:connect
+DisassociateHoursOfOperations:connect
 DisassociateInstanceStorageConfig:connect
 DisassociateLambdaFunction:connect
 DisassociateLexBot:connect
@@ -5829,6 +5831,7 @@ ListAssociatedContacts:connect
 ListAttachedFilesConfigurations:connect
 ListAuthenticationProfiles:connect
 ListBots:connect
+ListChildHoursOfOperations:connect
 ListContactEvaluations:connect
 ListContactFlowModuleAliases:connect
 ListContactFlowModuleVersions:connect
@@ -7627,6 +7630,7 @@ AcceptReservedInstancesExchangeQuote:ec2
 AcceptTransitGatewayClientVpnAttachment:ec2
 AcceptTransitGatewayMulticastDomainAssociations:ec2
 AcceptTransitGatewayPeeringAttachment:ec2
+AcceptTransitGatewaySseConnectAttachment:ec2
 AcceptTransitGatewayVpcAttachment:ec2
 AcceptVpcEndpointConnections:ec2
 AcceptVpcPeeringConnection:ec2
@@ -7778,6 +7782,7 @@ CreateTransitGatewayConnectPeer:ec2
 CreateTransitGatewayMeteringPolicy:ec2
 CreateTransitGatewayMeteringPolicyEntry:ec2
 CreateTransitGatewayMulticastDomain:ec2
+CreateTransitGatewayNetworkFunctionAttachment:ec2
 CreateTransitGatewayPeeringAttachment:ec2
 CreateTransitGatewayPolicyTable:ec2
 CreateTransitGatewayPolicyTableEntry:ec2
@@ -7880,6 +7885,7 @@ DeleteTransitGatewayConnectPeer:ec2
 DeleteTransitGatewayMeteringPolicy:ec2
 DeleteTransitGatewayMeteringPolicyEntry:ec2
 DeleteTransitGatewayMulticastDomain:ec2
+DeleteTransitGatewayNetworkFunctionAttachment:ec2
 DeleteTransitGatewayPeeringAttachment:ec2
 DeleteTransitGatewayPolicyTable:ec2
 DeleteTransitGatewayPolicyTableEntry:ec2
@@ -8072,6 +8078,7 @@ DescribeTransitGatewayConnectPeers:ec2
 DescribeTransitGatewayConnects:ec2
 DescribeTransitGatewayMeteringPolicies:ec2
 DescribeTransitGatewayMulticastDomains:ec2
+DescribeTransitGatewayNetworkFunctionAttachments:ec2
 DescribeTransitGatewayPeeringAttachments:ec2
 DescribeTransitGatewayPolicyTables:ec2
 DescribeTransitGatewayRouteTableAnnouncements:ec2
@@ -8188,6 +8195,7 @@ ExportClientVpnClientConfiguration:ec2
 ExportImage:ec2
 ExportTransitGatewayRoutes:ec2
 ExportVerifiedAccessInstanceClientConfiguration:ec2
+FailoverVolumes:ec2
 GetActiveVpnTunnelStatus:ec2
 GetAllowedImagesSettings:ec2
 GetAssociatedEnclaveCertificateIamRoles:ec2
@@ -8342,6 +8350,7 @@ ModifyTrafficMirrorSession:ec2
 ModifyTransitGateway:ec2
 ModifyTransitGatewayAttachmentNatConfiguration:ec2
 ModifyTransitGatewayMeteringPolicy:ec2
+ModifyTransitGatewayNetworkFunctionAttachment:ec2
 ModifyTransitGatewayPolicyTableEntry:ec2
 ModifyTransitGatewayPrefixListReference:ec2
 ModifyTransitGatewayVpcAttachment:ec2
@@ -8394,6 +8403,7 @@ RejectCapacityReservationBillingOwnership:ec2
 RejectTransitGatewayClientVpnAttachment:ec2
 RejectTransitGatewayMulticastDomainAssociations:ec2
 RejectTransitGatewayPeeringAttachment:ec2
+RejectTransitGatewaySseConnectAttachment:ec2
 RejectTransitGatewayVpcAttachment:ec2
 RejectVpcEndpointConnections:ec2
 RejectVpcPeeringConnection:ec2
@@ -11053,6 +11063,7 @@ DescribeEventTypes:health
 DescribeEvents:health
 DescribeEventsForOrganization:health
 DescribeHealthServiceStatusForOrganization:health
+DescribeServiceLifecycle:health
 DescribeTagKeys:health
 DescribeTagKeysForOrganization:health
 DescribeTags:health
@@ -22010,6 +22021,7 @@ UpdateMaintenanceStartTime:storagegateway
 UpdateNFSFileShare:storagegateway
 UpdateSMBFileShare:storagegateway
 UpdateSMBFileShareVisibility:storagegateway
+UpdateSMBLdapsSettings:storagegateway
 UpdateSMBLocalGroups:storagegateway
 UpdateSMBSecurityStrategy:storagegateway
 UpdateSnapshotSchedule:storagegateway
