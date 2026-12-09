@@ -149,6 +149,20 @@ ListEntitlements:account-access
 ListTagsForResource:account-access
 TagResource:account-access
 UntagResource:account-access
+BatchUpdateResourceDecision:account-resolution-center
+CreateCase:account-resolution-center
+GetAction:account-resolution-center
+GetResourceDeletion:account-resolution-center
+GetResourceDiscovery:account-resolution-center
+ListActions:account-resolution-center
+ListAffectedResources:account-resolution-center
+ListCases:account-resolution-center
+ListDocuments:account-resolution-center
+ListResources:account-resolution-center
+StartAccountResolution:account-resolution-center
+StartResourceDeletion:account-resolution-center
+StartResourceDiscovery:account-resolution-center
+UpdateResolution:account-resolution-center
 AcceptPrimaryEmailUpdate:account
 CloseAccount:account
 DeleteAlternateContact:account
@@ -3309,6 +3323,7 @@ GetCaseAuditEvents:cases
 GetCaseEventConfiguration:cases
 GetDomain:cases
 GetLayout:cases
+GetMergeCasesStatus:cases
 GetTemplate:cases
 ListCaseRules:cases
 ListCasesForContact:cases
@@ -3322,6 +3337,7 @@ PutCaseEventConfiguration:cases
 SearchAllRelatedItems:cases
 SearchCases:cases
 SearchRelatedItems:cases
+StartMergeCases:cases
 TagResource:cases
 UntagResource:cases
 UpdateCase:cases
@@ -4467,7 +4483,6 @@ CreateDomain:cloudwatch
 CreateDomainAccessGrantForOrganization:cloudwatch
 CreateDomainForOrganization:cloudwatch
 CreateExperiment:cloudwatch
-CreateIngestionEndpoint:cloudwatch
 CreateIntegration:cloudwatch
 CreateLookup:cloudwatch
 CreateOmniAgentAsset:cloudwatch
@@ -4492,7 +4507,6 @@ DeleteDomainAccessGrantForOrganization:cloudwatch
 DeleteDomainForOrganization:cloudwatch
 DeleteExperiment:cloudwatch
 DeleteExperimentRun:cloudwatch
-DeleteIngestionEndpoint:cloudwatch
 DeleteInsightRules:cloudwatch
 DeleteIntegration:cloudwatch
 DeleteLookup:cloudwatch
@@ -4533,7 +4547,6 @@ GetDomainAccessGrantForOrganization:cloudwatch
 GetDomainForOrganization:cloudwatch
 GetExperiment:cloudwatch
 GetExperimentRun:cloudwatch
-GetIngestionEndpoint:cloudwatch
 GetInsightRuleReport:cloudwatch
 GetIntegration:cloudwatch
 GetIntelligenceConfiguration:cloudwatch
@@ -4578,7 +4591,6 @@ ListDomains:cloudwatch
 ListEntitiesForMetric:cloudwatch
 ListExperimentRuns:cloudwatch
 ListExperiments:cloudwatch
-ListIngestionEndpoints:cloudwatch
 ListIntegrationTargets:cloudwatch
 ListIntegrations:cloudwatch
 ListLookups:cloudwatch
@@ -4642,7 +4654,6 @@ UpdateAlert:cloudwatch
 UpdateDomain:cloudwatch
 UpdateDomainForOrganization:cloudwatch
 UpdateExperiment:cloudwatch
-UpdateIngestionEndpoint:cloudwatch
 UpdateIntegration:cloudwatch
 UpdateLookup:cloudwatch
 UpdateOTelEnrichment:cloudwatch
@@ -11690,6 +11701,7 @@ CreateInvoiceUnit:invoicing
 CreateProcurementPortalPreference:invoicing
 DeleteInvoiceUnit:invoicing
 DeleteProcurementPortalPreference:invoicing
+GetEinvoiceDocument:invoicing
 GetInvoiceCorrection:invoicing
 GetInvoiceEmailDeliveryPreferences:invoicing
 GetInvoicePDF:invoicing
@@ -18366,6 +18378,8 @@ DescribeResourceGroupingRecommendationTask:resiliencehub
 GetDependencyInsights:resiliencehub
 GetFailureModeFinding:resiliencehub
 GetPolicy:resiliencehub
+GetResilienceScore:resiliencehub
+GetScoringConfiguration:resiliencehub
 GetService:resiliencehub
 GetSystem:resiliencehub
 GetTest:resiliencehub
@@ -18403,6 +18417,7 @@ ListResourceGroupingRecommendations:resiliencehub
 ListResources:resiliencehub
 ListServiceEvents:resiliencehub
 ListServiceFunctions:resiliencehub
+ListServiceScoreEvents:resiliencehub
 ListServiceTopologyEdges:resiliencehub
 ListServices:resiliencehub
 ListSopRecommendations:resiliencehub
@@ -18423,6 +18438,7 @@ ListUnsupportedAppVersionResources:resiliencehub
 ListUserJourneys:resiliencehub
 PublishAppVersion:resiliencehub
 PutDraftAppVersionTemplate:resiliencehub
+PutScoringConfiguration:resiliencehub
 PutTestSources:resiliencehub
 RejectResourceGroupingRecommendations:resiliencehub
 RemoveDraftAppVersionResourceMappings:resiliencehub
