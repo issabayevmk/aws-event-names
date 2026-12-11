@@ -7591,6 +7591,7 @@ ds:VerifyTrust
 dsql:AddPeerCluster
 dsql:AllowVendedLogDeliveryForResource
 dsql:CreateCluster
+dsql:CreateClusterFromSource
 dsql:CreateStream
 dsql:DbConnect
 dsql:DbConnectAdmin
@@ -7618,6 +7619,7 @@ dsql:StopRestoreJob
 dsql:TagResource
 dsql:UntagResource
 dsql:UpdateCluster
+dsql:UpdateClusterRecoveryConfiguration
 dsql:UpdateStream
 dynamodb:AssociateTableReplica
 dynamodb:BatchGetItem
@@ -9436,6 +9438,7 @@ es:AttachDataSource
 es:AuthorizeVpcEndpointAccess
 es:CancelDomainConfigChange
 es:CancelElasticsearchServiceSoftwareUpdate
+es:CancelIngestionJob
 es:CancelServiceSoftwareUpdate
 es:CompareDomainConfiguration
 es:CreateApplication
@@ -9443,6 +9446,8 @@ es:CreateDomain
 es:CreateElasticsearchDomain
 es:CreateElasticsearchServiceRole
 es:CreateIndex
+es:CreateIngestionJob
+es:CreateIngestionStream
 es:CreateOutboundConnection
 es:CreateOutboundCrossClusterSearchConnection
 es:CreatePackage
@@ -9457,6 +9462,7 @@ es:DeleteElasticsearchServiceRole
 es:DeleteInboundConnection
 es:DeleteInboundCrossClusterSearchConnection
 es:DeleteIndex
+es:DeleteIngestionStream
 es:DeleteOutboundConnection
 es:DeleteOutboundCrossClusterSearchConnection
 es:DeletePackage
@@ -9508,6 +9514,8 @@ es:GetDefaultApplicationSetting
 es:GetDirectQueryDataSource
 es:GetDomainMaintenanceStatus
 es:GetIndex
+es:GetIngestionJob
+es:GetIngestionStream
 es:GetMigration
 es:GetPackageVersionHistory
 es:GetUpgradeHistory
@@ -9523,6 +9531,8 @@ es:ListDomainsForPackage
 es:ListElasticsearchInstanceTypeDetails
 es:ListElasticsearchInstanceTypes
 es:ListElasticsearchVersions
+es:ListIngestionJobs
+es:ListIngestionStreams
 es:ListInsights
 es:ListInstanceTypeDetails
 es:ListMigrations
@@ -13269,6 +13279,7 @@ lambda:CreateCodeSigningConfig
 lambda:CreateEventSourceMapping
 lambda:CreateFunction
 lambda:CreateFunctionUrlConfig
+lambda:CreateLayer
 lambda:CreateMicrovmAuthToken
 lambda:CreateMicrovmImage
 lambda:CreateMicrovmShellAuthToken
@@ -13289,6 +13300,7 @@ lambda:DeleteFunctionCodeSigningConfig
 lambda:DeleteFunctionConcurrency
 lambda:DeleteFunctionEventInvokeConfig
 lambda:DeleteFunctionUrlConfig
+lambda:DeleteLayer
 lambda:DeleteLayerVersion
 lambda:DeleteMicrovmImage
 lambda:DeleteMicrovmImageVersion
@@ -13319,6 +13331,7 @@ lambda:GetFunctionEventInvokeConfig
 lambda:GetFunctionRecursionConfig
 lambda:GetFunctionScalingConfig
 lambda:GetFunctionUrlConfig
+lambda:GetLayer
 lambda:GetLayerVersion
 lambda:GetLayerVersionPolicy
 lambda:GetMicrovm
@@ -13406,6 +13419,7 @@ lambda:UpdateFunctionCodeSigningConfig
 lambda:UpdateFunctionConfiguration
 lambda:UpdateFunctionEventInvokeConfig
 lambda:UpdateFunctionUrlConfig
+lambda:UpdateLayer
 lambda:UpdateMicrovmImage
 lambda:UpdateMicrovmImageVersion
 lambda:UpdateNetworkConnector
@@ -15264,6 +15278,8 @@ mq:UpdateBroker
 mq:UpdateBrokerAccessConfiguration
 mq:UpdateConfiguration
 mq:UpdateUser
+neptune-db:CancelExportJob
+neptune-db:CancelIndexRebuild
 neptune-db:CancelLoaderJob
 neptune-db:CancelMLDataProcessingJob
 neptune-db:CancelMLModelTrainingJob
@@ -15274,7 +15290,9 @@ neptune-db:DeleteDataViaQuery
 neptune-db:DeleteMLEndpoint
 neptune-db:DeleteStatistics
 neptune-db:GetEngineStatus
+neptune-db:GetExportJobStatus
 neptune-db:GetGraphSummary
+neptune-db:GetIndexRebuildStatus
 neptune-db:GetLoaderJobStatus
 neptune-db:GetMLDataProcessingJobStatus
 neptune-db:GetMLEndpointStatus
@@ -15282,7 +15300,10 @@ neptune-db:GetMLModelTrainingJobStatus
 neptune-db:GetMLModelTransformJobStatus
 neptune-db:GetQueryStatus
 neptune-db:GetStatisticsStatus
+neptune-db:GetStorageInfo
 neptune-db:GetStreamRecords
+neptune-db:ListExportJobs
+neptune-db:ListIndexRebuilds
 neptune-db:ListLoaderJobs
 neptune-db:ListMLDataProcessingJobs
 neptune-db:ListMLEndpoints
@@ -15291,6 +15312,8 @@ neptune-db:ListMLModelTransformJobs
 neptune-db:ManageStatistics
 neptune-db:ReadDataViaQuery
 neptune-db:ResetDatabase
+neptune-db:StartExportJob
+neptune-db:StartIndexRebuild
 neptune-db:StartLoaderJob
 neptune-db:StartMLDataProcessingJob
 neptune-db:StartMLModelTrainingJob
@@ -19484,6 +19507,7 @@ s3vectors:DeleteVectorBucketPolicy
 s3vectors:DeleteVectors
 s3vectors:GetIndex
 s3vectors:GetVectorBucket
+s3vectors:GetVectorBucketLogging
 s3vectors:GetVectorBucketPolicy
 s3vectors:GetVectors
 s3vectors:ListIndexes
@@ -19491,6 +19515,7 @@ s3vectors:ListTagsForResource
 s3vectors:ListVectorBuckets
 s3vectors:ListVectors
 s3vectors:PutVectorBucketDefaultIndexMode
+s3vectors:PutVectorBucketLogging
 s3vectors:PutVectorBucketPolicy
 s3vectors:PutVectors
 s3vectors:QueryVectors
