@@ -10714,6 +10714,7 @@ RunStatement:glue
 SearchAssets:glue
 SearchTables:glue
 SendFeedback:glue
+SendMetadata:glue
 SendRecipeAction:glue
 StartBlueprintRun:glue
 StartColumnStatisticsTaskRun:glue
