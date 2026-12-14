@@ -12351,6 +12351,7 @@ DeleteDashboard:iotsitewise
 DeleteDataset:iotsitewise
 DeleteGateway:iotsitewise
 DeletePipeline:iotsitewise
+DeletePipelineExecutionArtifacts:iotsitewise
 DeletePortal:iotsitewise
 DeleteProject:iotsitewise
 DeleteTask:iotsitewise
@@ -12439,6 +12440,7 @@ PutAssetModelInterfaceRelationship:iotsitewise
 PutDefaultEncryptionConfiguration:iotsitewise
 PutLoggingOptions:iotsitewise
 PutStorageConfiguration:iotsitewise
+RedrivePipelineExecution:iotsitewise
 StartPipelineExecution:iotsitewise
 StartQuery:iotsitewise
 StartSearch:iotsitewise
@@ -16094,6 +16096,7 @@ UpdateVariantStore:omics
 UpdateWorkflow:omics
 UpdateWorkflowVersion:omics
 UploadReadSetPart:omics
+UseConfiguration:omics
 CreateDeviceActivationQrCode:one
 CreateDeviceConfigurationTemplate:one
 CreateDeviceInstance:one
