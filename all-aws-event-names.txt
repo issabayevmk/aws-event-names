@@ -5253,6 +5253,7 @@ codewhisperer:ListCustomizationVersions
 codewhisperer:ListCustomizations
 codewhisperer:ListProfiles
 codewhisperer:ListTagsForResource
+codewhisperer:StartEnterpriseManagementOptIn
 codewhisperer:TagResource
 codewhisperer:TestOtelConnection
 codewhisperer:UntagResource
@@ -13332,6 +13333,7 @@ lambda:AddLayerVersionPermission
 lambda:AddPermission
 lambda:AssociateRuntimeAlias
 lambda:AssociateRuntimeVersion
+lambda:CancelDurableExecutionJob
 lambda:CheckpointDurableExecution
 lambda:ConnectMicrovm
 lambda:CreateAlias
@@ -13382,6 +13384,7 @@ lambda:GetCapacityProvider
 lambda:GetCodeSigningConfig
 lambda:GetDurableExecution
 lambda:GetDurableExecutionHistory
+lambda:GetDurableExecutionJob
 lambda:GetDurableExecutionState
 lambda:GetEventSourceMapping
 lambda:GetFunction
@@ -13418,6 +13421,7 @@ lambda:InvokeWebFunctionEndpoint
 lambda:ListAliases
 lambda:ListCapacityProviders
 lambda:ListCodeSigningConfigs
+lambda:ListDurableExecutionJobs
 lambda:ListDurableExecutionsByFunction
 lambda:ListEventSourceMappings
 lambda:ListFunctionEventInvokeConfigs
@@ -13467,6 +13471,7 @@ lambda:SendDurableExecutionCallbackFailure
 lambda:SendDurableExecutionCallbackHeartbeat
 lambda:SendDurableExecutionCallbackSuccess
 lambda:StopDurableExecution
+lambda:StopDurableExecutionsByFunction
 lambda:SuspendMicrovm
 lambda:TagResource
 lambda:TerminateMicrovm
