@@ -3239,15 +3239,21 @@ GetBillingViewData:billing
 GetContractInformation:billing
 GetCreditAllocationHistory:billing
 GetCredits:billing
+GetCumulativeTracking:billing
 GetEnterpriseSupportChargeSummary:billing
 GetEnterpriseSupportContractDetails:billing
+GetForecastTracking:billing
 GetIAMAccessPreference:billing
+GetMonthlyTracking:billing
+GetPayerTracking:billing
 GetResourcePolicy:billing
 GetSellerOfRecord:billing
+ListAccountContractMappings:billing
 ListBillingViewSegments:billing
 ListBillingViews:billing
 ListBusinessSupportAccountCharges:billing
 ListBusinessSupportSubscriptionHistory:billing
+ListContractClins:billing
 ListContracts:billing
 ListContractualInvestmentAttestations:billing
 ListContractualInvestmentSummaries:billing
@@ -14781,6 +14787,7 @@ CreateSourceLocation:mediatailor
 CreateVodSource:mediatailor
 DeleteChannel:mediatailor
 DeleteChannelPolicy:mediatailor
+DeleteFunction:mediatailor
 DeleteLiveSource:mediatailor
 DeletePlaybackConfiguration:mediatailor
 DeletePrefetchSchedule:mediatailor
@@ -14794,10 +14801,12 @@ DescribeSourceLocation:mediatailor
 DescribeVodSource:mediatailor
 GetChannelPolicy:mediatailor
 GetChannelSchedule:mediatailor
+GetFunction:mediatailor
 GetPlaybackConfiguration:mediatailor
 GetPrefetchSchedule:mediatailor
 ListAlerts:mediatailor
 ListChannels:mediatailor
+ListFunctions:mediatailor
 ListLiveSources:mediatailor
 ListPlaybackConfigurations:mediatailor
 ListPrefetchSchedules:mediatailor
@@ -14805,6 +14814,7 @@ ListSourceLocations:mediatailor
 ListTagsForResource:mediatailor
 ListVodSources:mediatailor
 PutChannelPolicy:mediatailor
+PutFunction:mediatailor
 PutPlaybackConfiguration:mediatailor
 StartChannel:mediatailor
 StopChannel:mediatailor
@@ -20550,6 +20560,8 @@ CreateConnectorV2:securityhub
 CreateFindingAggregator:securityhub
 CreateInsight:securityhub
 CreateMembers:securityhub
+CreateProviderDeployment:securityhub
+CreateProviderTenant:securityhub
 CreateTicketV2:securityhub
 DeclineInvitations:securityhub
 DeleteActionTarget:securityhub
@@ -20562,6 +20574,8 @@ DeleteFindingAggregator:securityhub
 DeleteInsight:securityhub
 DeleteInvitations:securityhub
 DeleteMembers:securityhub
+DeleteProviderDeployment:securityhub
+DeleteProviderTenant:securityhub
 DescribeActionTargets:securityhub
 DescribeHub:securityhub
 DescribeOrganizationConfiguration:securityhub
@@ -20609,6 +20623,8 @@ GetInsights:securityhub
 GetInvitationsCount:securityhub
 GetMasterAccount:securityhub
 GetMembers:securityhub
+GetProviderDeployment:securityhub
+GetProviderTenant:securityhub
 GetRecommendedPolicyV2:securityhub
 GetRemediationsV2:securityhub
 GetResourcesStatisticsV2:securityhub
@@ -20638,15 +20654,19 @@ ListFreeTrialStatusesV2:securityhub
 ListInvitations:securityhub
 ListMembers:securityhub
 ListOrganizationAdminAccounts:securityhub
+ListProviderDeployments:securityhub
+ListProviderTenants:securityhub
 ListSecurityControlDefinitions:securityhub
 ListStandardsControlAssociations:securityhub
 ListTagsForResource:securityhub
 PutCSPMOrganizationsImportStatus:securityhub
+PutProviderParameters:securityhub
 SendFindingEvents:securityhub
 SendInsightEvents:securityhub
 StartConfigurationPolicyAssociation:securityhub
 StartConfigurationPolicyDisassociation:securityhub
 StartExportJobV2:securityhub
+StartProviderDeployment:securityhub
 TagResource:securityhub
 UntagResource:securityhub
 UpdateActionTarget:securityhub
@@ -20659,6 +20679,8 @@ UpdateFindingAggregator:securityhub
 UpdateFindings:securityhub
 UpdateInsight:securityhub
 UpdateOrganizationConfiguration:securityhub
+UpdateProviderDeployment:securityhub
+UpdateProviderTenant:securityhub
 UpdateSecurityControl:securityhub
 UpdateSecurityHubConfiguration:securityhub
 UpdateSecurityHubV2:securityhub
@@ -20912,6 +20934,7 @@ CreateDedicatedIpPool:ses
 CreateDedicatedIpPool:ses
 CreateDeliverabilityTestReport:ses
 CreateDeliverabilityTestReport:ses
+CreateDnsSetupUrl:ses
 CreateEmailIdentity:ses
 CreateEmailIdentity:ses
 CreateEmailIdentityPolicy:ses
@@ -21013,6 +21036,7 @@ GetEmailIdentity:ses
 GetEmailIdentityPolicies:ses
 GetEmailTemplate:ses
 GetExportJob:ses
+GetHealth:ses
 GetIdentityDkimAttributes:ses
 GetIdentityMailFromDomainAttributes:ses
 GetIdentityNotificationAttributes:ses
@@ -21023,6 +21047,7 @@ GetIngressPoint:ses
 GetMemberOfAddressList:ses
 GetMessageInsights:ses
 GetMultiRegionEndpoint:ses
+GetRecommendation:ses
 GetRelay:ses
 GetReputationEntity:ses
 GetRuleSet:ses
@@ -21065,6 +21090,7 @@ ListMembersOfAddressList:ses
 ListMultiRegionEndpoints:ses
 ListReceiptFilters:ses
 ListReceiptRuleSets:ses
+ListRecommendationEvents:ses
 ListRecommendations:ses
 ListRelays:ses
 ListReputationEntities:ses
@@ -21169,6 +21195,7 @@ UpdateEmailIdentityPolicy:ses
 UpdateEmailTemplate:ses
 UpdateIngressPoint:ses
 UpdateReceiptRule:ses
+UpdateRecommendation:ses
 UpdateRelay:ses
 UpdateReputationEntityCustomerManagedStatus:ses
 UpdateReputationEntityPolicy:ses
