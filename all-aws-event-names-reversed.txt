@@ -6245,12 +6245,14 @@ CreateEnvironment:continuum
 CreateIntegration:continuum
 CreatePackageDecision:continuum
 CreatePentest:continuum
+CreatePrivateConnection:continuum
 CreateSupplyChainPolicy:continuum
 CreateSupplyChainPolicyException:continuum
 CreateTargetDomain:continuum
 DeleteCollector:continuum
 DeleteEnvironment:continuum
 DeleteIntegration:continuum
+DeletePrivateConnection:continuum
 DeleteSupplyChainPolicy:continuum
 DeleteSupplyChainPolicyException:continuum
 DeleteTargetDomain:continuum
@@ -6265,6 +6267,8 @@ GetEnvironment:continuum
 GetIntegration:continuum
 GetPackageDecision:continuum
 GetPentestEstimate:continuum
+GetPrivateConnection:continuum
+GetProviderRegistrationManifest:continuum
 GetResourcePolicy:continuum
 GetSupplyChainManagedPolicy:continuum
 GetSupplyChainPolicy:continuum
@@ -6292,6 +6296,7 @@ ListPentestResourcesFromIntegration:continuum
 ListPentestThreatModelRuns:continuum
 ListPentestThreats:continuum
 ListPentests:continuum
+ListPrivateConnections:continuum
 ListSupplyChainPolicies:continuum
 ListSupplyChainPolicyExceptions:continuum
 ListTagsForResource:continuum
@@ -6316,6 +6321,7 @@ UpdatePentest:continuum
 UpdatePentestDiscoveredDomains:continuum
 UpdatePentestFinding:continuum
 UpdatePentestIntegratedResources:continuum
+UpdatePrivateConnectionCertificate:continuum
 UpdateSupplyChainPolicy:continuum
 UpdateSupplyChainPolicyException:continuum
 UpdateTargetDomain:continuum
