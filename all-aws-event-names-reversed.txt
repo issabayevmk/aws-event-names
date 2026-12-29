@@ -7705,6 +7705,7 @@ TagResource:dsql
 UntagResource:dsql
 UpdateCluster:dsql
 UpdateClusterRecoveryConfiguration:dsql
+UpdateClusterVersions:dsql
 UpdateStream:dsql
 AssociateTableReplica:dynamodb
 BatchGetItem:dynamodb
@@ -24114,6 +24115,7 @@ ModifySelfservicePermissions:workspaces
 ModifyStreamingProperties:workspaces
 ModifyWorkspaceAccessProperties:workspaces
 ModifyWorkspaceCreationProperties:workspaces
+ModifyWorkspaceIamProperties:workspaces
 ModifyWorkspaceProperties:workspaces
 ModifyWorkspaceState:workspaces
 Personalization:workspaces
