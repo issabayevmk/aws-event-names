@@ -13833,6 +13833,7 @@ lightsail:AttachDisk
 lightsail:AttachInstancesToLoadBalancer
 lightsail:AttachLoadBalancerTlsCertificate
 lightsail:AttachStaticIp
+lightsail:CheckSubdomainAvailability
 lightsail:CloseInstancePublicPorts
 lightsail:CopySnapshot
 lightsail:CreateBucket
@@ -13859,6 +13860,7 @@ lightsail:CreateLoadBalancerTlsCertificate
 lightsail:CreateRelationalDatabase
 lightsail:CreateRelationalDatabaseFromSnapshot
 lightsail:CreateRelationalDatabaseSnapshot
+lightsail:CreateSubdomain
 lightsail:DeleteAlarm
 lightsail:DeleteAutoSnapshot
 lightsail:DeleteBucket
@@ -13880,6 +13882,7 @@ lightsail:DeleteLoadBalancer
 lightsail:DeleteLoadBalancerTlsCertificate
 lightsail:DeleteRelationalDatabase
 lightsail:DeleteRelationalDatabaseSnapshot
+lightsail:DeleteSubdomain
 lightsail:DetachCertificateFromDistribution
 lightsail:DetachDisk
 lightsail:DetachInstancesFromLoadBalancer
@@ -13953,6 +13956,7 @@ lightsail:GetRelationalDatabases
 lightsail:GetSetupHistory
 lightsail:GetStaticIp
 lightsail:GetStaticIps
+lightsail:GetSubdomains
 lightsail:ImportKeyPair
 lightsail:IsVpcPeered
 lightsail:OpenInstancePublicPorts
@@ -13988,6 +13992,7 @@ lightsail:UpdateInstanceMetadataOptions
 lightsail:UpdateLoadBalancerAttribute
 lightsail:UpdateRelationalDatabase
 lightsail:UpdateRelationalDatabaseParameters
+lightsail:UpdateSubdomainAssociation
 logs:AssociateKmsKey
 logs:AssociateSourceToS3TableIntegration
 logs:CallWithBearerToken
@@ -23921,6 +23926,7 @@ workspaces-instances:ListRegions
 workspaces-instances:ListTagsForResource
 workspaces-instances:ListWorkspaceInstances
 workspaces-instances:ModifyVolume
+workspaces-instances:ModifyWorkspaceInstance
 workspaces-instances:TagResource
 workspaces-instances:UntagResource
 workspaces-web:AssociateBrowserSettings
